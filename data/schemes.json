@@ -1,0 +1,286 @@
+{
+  "meta": {
+    "note": "Prototype scheme data compiled from official/district government pages. Rules are summarised and must be verified on the official portal before applying. Last reviewed: 29 Nov 2026.",
+    "lastReviewed": "2026-11-29"
+  },
+  "schemes": [
+    {
+      "id": "ignoaps",
+      "level": "central",
+      "intents": ["pension"],
+      "name": {
+        "en": "Indira Gandhi National Old Age Pension Scheme (IGNOAPS)",
+        "hi": "इंदिरा गांधी राष्ट्रीय वृद्धावस्था पेंशन योजना",
+        "mr": "इंदिरा गांधी राष्ट्रीय वृद्धापकाळ निवृत्तीवेतन योजना"
+      },
+      "benefit": {
+        "en": "Central share ₹200/month (age 60–79) or ₹500/month (80+). States add their own top-up; in Maharashtra the combined amount is ₹1,500/month.",
+        "hi": "केंद्र का हिस्सा ₹200 प्रति माह (60–79 वर्ष) या ₹500 प्रति माह (80+)। राज्य अपनी ओर से राशि जोड़ते हैं; महाराष्ट्र में कुल ₹1,500 प्रति माह।",
+        "mr": "केंद्राचा वाटा ₹200 दरमहा (60–79 वर्षे) किंवा ₹500 दरमहा (80+). राज्य स्वतःची रक्कम जोडते; महाराष्ट्रात एकूण ₹1,500 दरमहा."
+      },
+      "rules": {
+        "en": "Age 60+ (Maharashtra implements from 65+) and household on the BPL list.",
+        "hi": "आयु 60+ (महाराष्ट्र में 65+) और परिवार BPL सूची में होना चाहिए।",
+        "mr": "वय 60+ (महाराष्ट्रात 65+) आणि कुटुंब BPL यादीत असावे."
+      },
+      "documents": ["aadhaar", "ageProof", "residence", "bplProof", "bank", "photo"],
+      "apply": {
+        "en": ["Visit the Gram Panchayat (village) or Municipal office (town), or the Tehsil / Social Welfare office.", "Ask for the old age pension (NSAP) form, or apply on your state's service portal (Maharashtra: Aaple Sarkar).", "Attach copies of documents and submit.", "Keep the acknowledgement / application number safely — you need it to track status."],
+        "hi": ["ग्राम पंचायत (गाँव) या नगरपालिका कार्यालय (शहर), या तहसील / समाज कल्याण कार्यालय जाएँ।", "वृद्धावस्था पेंशन (NSAP) फॉर्म माँगें, या राज्य के सेवा पोर्टल पर आवेदन करें (महाराष्ट्र: आपले सरकार)।", "दस्तावेज़ों की कॉपी लगाकर जमा करें।", "पावती / आवेदन नंबर सँभालकर रखें — स्थिति जानने के लिए ज़रूरी है।"],
+        "mr": ["ग्रामपंचायत (गाव) किंवा नगरपालिका कार्यालय (शहर), किंवा तहसील / समाजकल्याण कार्यालयात जा.", "वृद्धापकाळ निवृत्तीवेतन (NSAP) अर्ज मागा, किंवा राज्याच्या सेवा पोर्टलवर अर्ज करा (महाराष्ट्र: आपले सरकार).", "कागदपत्रांच्या प्रती जोडून अर्ज जमा करा.", "पोचपावती / अर्ज क्रमांक जपून ठेवा — स्थिती तपासण्यासाठी लागतो."]
+      },
+      "applyUrl": "https://nsap.nic.in",
+      "trackUrl": "https://nsap.nic.in",
+      "sourceUrl": "https://nsap.nic.in"
+    },
+    {
+      "id": "shravanbal",
+      "level": "maharashtra",
+      "intents": ["pension"],
+      "name": {
+        "en": "Shravanbal Seva Rajya Nivruttivetan Yojana (Maharashtra)",
+        "hi": "श्रावणबाळ सेवा राज्य निवृत्तिवेतन योजना (महाराष्ट्र)",
+        "mr": "श्रावणबाळ सेवा राज्य निवृत्तीवेतन योजना (महाराष्ट्र)"
+      },
+      "benefit": {
+        "en": "₹1,500 per month pension.",
+        "hi": "₹1,500 प्रति माह पेंशन।",
+        "mr": "₹1,500 दरमहा निवृत्तीवेतन."
+      },
+      "rules": {
+        "en": "Age 65+, resident of Maharashtra for at least 15 years, and either on the BPL list or annual family income up to ₹21,000.",
+        "hi": "आयु 65+, कम से कम 15 साल से महाराष्ट्र निवासी, और BPL सूची में नाम या सालाना पारिवारिक आय ₹21,000 तक।",
+        "mr": "वय 65+, किमान 15 वर्षे महाराष्ट्राचे रहिवासी, आणि BPL यादीत नाव किंवा वार्षिक कौटुंबिक उत्पन्न ₹21,000 पर्यंत."
+      },
+      "documents": ["aadhaar", "ageProof", "domicile", "incomeCert", "bplProof", "bank", "photo"],
+      "apply": {
+        "en": ["Apply online on Aaple Sarkar (Social Justice dept. service) or submit the form at the Collector office / Tehsildar / Talathi.", "Attach age proof, income certificate (from Tehsildar) and residence proof.", "Note the application ID shown on the receipt.", "Track status on the SJSA portal (sas.mahait.org)."],
+        "hi": ["आपले सरकार पोर्टल (समाज कल्याण विभाग) पर ऑनलाइन आवेदन करें या कलेक्टर / तहसीलदार / तलाठी कार्यालय में फॉर्म जमा करें।", "आयु प्रमाण, आय प्रमाणपत्र (तहसीलदार से) और निवास प्रमाण लगाएँ।", "रसीद पर दिया आवेदन ID लिख लें।", "SJSA पोर्टल (sas.mahait.org) पर स्थिति देखें।"],
+        "mr": ["आपले सरकार पोर्टलवर (सामाजिक न्याय विभाग) ऑनलाइन अर्ज करा किंवा जिल्हाधिकारी / तहसीलदार / तलाठी कार्यालयात अर्ज द्या.", "वयाचा पुरावा, उत्पन्न दाखला (तहसीलदार) आणि रहिवासी पुरावा जोडा.", "पावतीवरील अर्ज ID लिहून ठेवा.", "SJSA पोर्टलवर (sas.mahait.org) स्थिती तपासा."]
+      },
+      "applyUrl": "https://aaplesarkar.mahaonline.gov.in",
+      "trackUrl": "https://sas.mahait.org",
+      "sourceUrl": "https://sjsa.maharashtra.gov.in"
+    },
+    {
+      "id": "pmkisan",
+      "level": "central",
+      "intents": ["farmer"],
+      "name": {
+        "en": "PM-KISAN Samman Nidhi",
+        "hi": "पीएम-किसान सम्मान निधि",
+        "mr": "पीएम-किसान सन्मान निधी"
+      },
+      "benefit": {
+        "en": "₹6,000 per year, paid in three instalments of ₹2,000 directly to the bank account.",
+        "hi": "₹6,000 प्रति वर्ष, ₹2,000 की तीन किस्तों में सीधे बैंक खाते में।",
+        "mr": "₹6,000 दरवर्षी, ₹2,000 च्या तीन हप्त्यांत थेट बँक खात्यात."
+      },
+      "rules": {
+        "en": "Farmer family owning cultivable land in its name. Excluded: income-tax payers, serving/retired government employees (except Group D/MTS), pensioners getting ₹10,000+/month, MPs/MLAs and other constitutional post holders, registered professionals (doctors, engineers, lawyers, CAs). e-KYC is mandatory.",
+        "hi": "जिस किसान परिवार के नाम पर खेती की ज़मीन हो। बाहर: आयकर भरने वाले, सरकारी कर्मचारी/रिटायर्ड (ग्रुप D/MTS को छोड़कर), ₹10,000+ मासिक पेंशन वाले, सांसद/विधायक, पंजीकृत पेशेवर (डॉक्टर, इंजीनियर, वकील, CA)। e-KYC ज़रूरी।",
+        "mr": "ज्या शेतकरी कुटुंबाच्या नावावर शेतजमीन आहे. वगळलेले: आयकर भरणारे, सरकारी कर्मचारी/निवृत्त (गट ड/MTS वगळून), ₹10,000+ मासिक पेन्शनधारक, खासदार/आमदार, नोंदणीकृत व्यावसायिक (डॉक्टर, अभियंता, वकील, CA). e-KYC आवश्यक."
+      },
+      "documents": ["aadhaar", "landRecord", "bank", "mobile"],
+      "apply": {
+        "en": ["Go to pmkisan.gov.in → 'New Farmer Registration', or visit your nearest CSC centre or Talathi / Krishi Sahayak.", "Enter Aadhaar, land details (7/12 extract in Maharashtra) and bank details.", "Complete e-KYC (OTP or biometric at CSC).", "Save the registration number; check 'Know Your Status' on the portal."],
+        "hi": ["pmkisan.gov.in → 'New Farmer Registration' पर जाएँ, या नज़दीकी CSC केंद्र / पटवारी / कृषि सहायक से मिलें।", "आधार, ज़मीन का विवरण (खतौनी / 7/12) और बैंक विवरण भरें।", "e-KYC पूरा करें (OTP या CSC पर बायोमेट्रिक)।", "रजिस्ट्रेशन नंबर सँभालें; पोर्टल पर 'Know Your Status' देखें।"],
+        "mr": ["pmkisan.gov.in → 'New Farmer Registration' वर जा, किंवा जवळच्या CSC केंद्रात / तलाठी / कृषी सहायकाकडे जा.", "आधार, जमिनीचा तपशील (7/12 उतारा) आणि बँक तपशील भरा.", "e-KYC पूर्ण करा (OTP किंवा CSC वर बायोमेट्रिक).", "नोंदणी क्रमांक जपून ठेवा; पोर्टलवर 'Know Your Status' तपासा."]
+      },
+      "applyUrl": "https://pmkisan.gov.in",
+      "trackUrl": "https://pmkisan.gov.in",
+      "sourceUrl": "https://pmkisan.gov.in"
+    },
+    {
+      "id": "pmfby",
+      "level": "central",
+      "intents": ["farmer"],
+      "name": {
+        "en": "Pradhan Mantri Fasal Bima Yojana (crop insurance)",
+        "hi": "प्रधानमंत्री फसल बीमा योजना",
+        "mr": "प्रधानमंत्री पीक विमा योजना"
+      },
+      "benefit": {
+        "en": "Insurance against crop loss from natural calamities, pests and disease, at a low farmer premium (usually 2% Kharif, 1.5% Rabi, 5% commercial crops).",
+        "hi": "प्राकृतिक आपदा, कीट और बीमारी से फसल नुकसान का बीमा, कम प्रीमियम पर (आमतौर पर खरीफ 2%, रबी 1.5%, व्यावसायिक फसल 5%)।",
+        "mr": "नैसर्गिक आपत्ती, कीड व रोगामुळे होणाऱ्या पीक नुकसानीचा विमा, कमी हप्त्यात (साधारण खरीप 2%, रब्बी 1.5%, व्यापारी पिके 5%)."
+      },
+      "rules": {
+        "en": "Any farmer (owner or tenant/sharecropper) growing a notified crop in a notified area. Enrol before the season's cut-off date.",
+        "hi": "कोई भी किसान (मालिक या बटाईदार) जो अधिसूचित क्षेत्र में अधिसूचित फसल उगाता हो। मौसम की अंतिम तारीख से पहले नामांकन।",
+        "mr": "अधिसूचित क्षेत्रात अधिसूचित पीक घेणारा कोणताही शेतकरी (मालक किंवा कूळ). हंगामाच्या अंतिम तारखेपूर्वी नोंदणी."
+      },
+      "documents": ["aadhaar", "landRecord", "sowingCert", "bank"],
+      "apply": {
+        "en": ["Enrol through your bank, CSC centre, insurance agent or pmfby.gov.in before the season deadline.", "Give land / sowing details and pay the farmer share of premium.", "Keep the policy receipt; report crop loss within 72 hours via the Crop Insurance app or helpline."],
+        "hi": ["मौसम की अंतिम तारीख से पहले बैंक, CSC केंद्र, बीमा एजेंट या pmfby.gov.in से नामांकन करें।", "ज़मीन / बुवाई का विवरण दें और किसान का प्रीमियम हिस्सा भरें।", "पॉलिसी रसीद रखें; फसल नुकसान 72 घंटे में Crop Insurance ऐप या हेल्पलाइन पर बताएँ।"],
+        "mr": ["हंगामाच्या अंतिम तारखेपूर्वी बँक, CSC केंद्र, विमा प्रतिनिधी किंवा pmfby.gov.in वरून नोंदणी करा.", "जमीन / पेरणीचा तपशील द्या आणि शेतकरी हिस्सा भरा.", "पॉलिसी पावती ठेवा; पीक नुकसान 72 तासांत Crop Insurance ॲप किंवा हेल्पलाइनवर कळवा."]
+      },
+      "applyUrl": "https://pmfby.gov.in",
+      "trackUrl": "https://pmfby.gov.in",
+      "sourceUrl": "https://pmfby.gov.in"
+    },
+    {
+      "id": "pmayg",
+      "level": "central",
+      "intents": ["housing", "pension", "farmer", "women"],
+      "name": {
+        "en": "Pradhan Mantri Awas Yojana – Gramin (rural housing)",
+        "hi": "प्रधानमंत्री आवास योजना – ग्रामीण",
+        "mr": "प्रधानमंत्री आवास योजना – ग्रामीण"
+      },
+      "benefit": {
+        "en": "₹1.20 lakh (plains) or ₹1.30 lakh (hilly/difficult areas) to build a pucca house, plus toilet support through other schemes.",
+        "hi": "पक्का घर बनाने के लिए ₹1.20 लाख (मैदानी) या ₹1.30 लाख (पहाड़ी/कठिन क्षेत्र)।",
+        "mr": "पक्के घर बांधण्यासाठी ₹1.20 लाख (सपाट भाग) किंवा ₹1.30 लाख (डोंगरी/दुर्गम भाग)."
+      },
+      "rules": {
+        "en": "Rural household that is houseless or lives in a kutcha / dilapidated house. Selection is from the official survey list (SECC / Awaas+) verified by the Gram Sabha.",
+        "hi": "ग्रामीण परिवार जो बेघर हो या कच्चे / जर्जर घर में रहता हो। चयन सरकारी सर्वे सूची (SECC / आवास+) से, ग्राम सभा द्वारा सत्यापित।",
+        "mr": "ग्रामीण कुटुंब जे बेघर आहे किंवा कच्च्या / मोडकळीस आलेल्या घरात राहते. निवड सरकारी सर्वेक्षण यादीतून (SECC / आवास+), ग्रामसभेने पडताळलेली."
+      },
+      "documents": ["aadhaar", "bank", "jobCard", "residence"],
+      "apply": {
+        "en": ["Ask the Gram Panchayat / Gram Sevak whether your family is on the Awaas+ survey list.", "If not listed, ask how to be included in the next survey.", "If selected, submit Aadhaar, bank and MGNREGA job card details at the Panchayat."],
+        "hi": ["ग्राम पंचायत / ग्राम सेवक से पूछें कि आपका परिवार आवास+ सर्वे सूची में है या नहीं।", "अगर नहीं है, तो अगले सर्वे में नाम जुड़वाने का तरीका पूछें।", "चयन होने पर पंचायत में आधार, बैंक और मनरेगा जॉब कार्ड विवरण जमा करें।"],
+        "mr": ["ग्रामपंचायत / ग्रामसेवकाकडे विचारा की तुमचे कुटुंब आवास+ सर्वेक्षण यादीत आहे का.", "नसल्यास पुढील सर्वेक्षणात नाव कसे जोडायचे ते विचारा.", "निवड झाल्यास पंचायतीत आधार, बँक आणि मनरेगा जॉब कार्ड तपशील द्या."]
+      },
+      "applyUrl": "https://pmayg.nic.in",
+      "trackUrl": "https://pmayg.nic.in",
+      "sourceUrl": "https://pmayg.nic.in"
+    },
+    {
+      "id": "pmayu",
+      "level": "central",
+      "intents": ["housing", "women"],
+      "name": {
+        "en": "Pradhan Mantri Awas Yojana – Urban 2.0",
+        "hi": "प्रधानमंत्री आवास योजना – शहरी 2.0",
+        "mr": "प्रधानमंत्री आवास योजना – शहरी 2.0"
+      },
+      "benefit": {
+        "en": "Central assistance to build, buy or rent an affordable house in towns and cities (amount depends on the component chosen).",
+        "hi": "शहरों में सस्ता घर बनाने, खरीदने या किराये पर लेने के लिए केंद्रीय सहायता (राशि चुने गए घटक पर निर्भर)।",
+        "mr": "शहरात परवडणारे घर बांधणे, खरेदी किंवा भाड्याने घेण्यासाठी केंद्रीय मदत (रक्कम निवडलेल्या घटकावर अवलंबून)."
+      },
+      "rules": {
+        "en": "Urban family with annual income up to ₹9 lakh (EWS up to ₹3 lakh, LIG ₹3–6 lakh, MIG ₹6–9 lakh) that does not own a pucca house anywhere in India.",
+        "hi": "शहरी परिवार जिसकी सालाना आय ₹9 लाख तक हो (EWS ₹3 लाख तक, LIG ₹3–6 लाख, MIG ₹6–9 लाख) और भारत में कहीं भी पक्का घर न हो।",
+        "mr": "शहरी कुटुंब ज्याचे वार्षिक उत्पन्न ₹9 लाखांपर्यंत आहे (EWS ₹3 लाखांपर्यंत, LIG ₹3–6 लाख, MIG ₹6–9 लाख) आणि भारतात कुठेही पक्के घर नाही."
+      },
+      "documents": ["aadhaar", "incomeCert", "residence", "bank", "noHouseAffidavit"],
+      "apply": {
+        "en": ["Apply on the PMAY-U 2.0 portal or at your Municipal office / CSC centre.", "Enter Aadhaar of family members, income and address details.", "Save the application reference number for tracking."],
+        "hi": ["PMAY-U 2.0 पोर्टल पर या नगरपालिका कार्यालय / CSC केंद्र में आवेदन करें।", "परिवार के सदस्यों का आधार, आय और पता भरें।", "स्थिति जानने के लिए आवेदन संदर्भ नंबर सँभालें।"],
+        "mr": ["PMAY-U 2.0 पोर्टलवर किंवा नगरपालिका कार्यालय / CSC केंद्रात अर्ज करा.", "कुटुंबातील सदस्यांचे आधार, उत्पन्न आणि पत्ता भरा.", "स्थिती तपासण्यासाठी अर्ज संदर्भ क्रमांक जपून ठेवा."]
+      },
+      "applyUrl": "https://pmay-urban.gov.in",
+      "trackUrl": "https://pmay-urban.gov.in",
+      "sourceUrl": "https://pmay-urban.gov.in"
+    },
+    {
+      "id": "ladkibahin",
+      "level": "maharashtra",
+      "intents": ["women"],
+      "name": {
+        "en": "Mukhyamantri Majhi Ladki Bahin Yojana (Maharashtra)",
+        "hi": "मुख्यमंत्री माझी लाडकी बहीण योजना (महाराष्ट्र)",
+        "mr": "मुख्यमंत्री माझी लाडकी बहीण योजना (महाराष्ट्र)"
+      },
+      "benefit": {
+        "en": "₹1,500 per month directly to the woman's Aadhaar-linked bank account.",
+        "hi": "₹1,500 प्रति माह सीधे महिला के आधार से जुड़े बैंक खाते में।",
+        "mr": "₹1,500 दरमहा थेट महिलेच्या आधार-संलग्न बँक खात्यात."
+      },
+      "rules": {
+        "en": "Woman aged 21–65, resident of Maharashtra, annual family income up to ₹2.5 lakh. Families with an income-tax payer or government employee are excluded. e-KYC (including husband/father) is mandatory. Check on the portal whether new registrations are open.",
+        "hi": "21–65 वर्ष की महिला, महाराष्ट्र निवासी, सालाना पारिवारिक आय ₹2.5 लाख तक। परिवार में आयकरदाता या सरकारी कर्मचारी हो तो पात्र नहीं। e-KYC (पति/पिता सहित) ज़रूरी। नए पंजीकरण खुले हैं या नहीं, पोर्टल पर जाँचें।",
+        "mr": "21–65 वयोगटातील महिला, महाराष्ट्र रहिवासी, वार्षिक कौटुंबिक उत्पन्न ₹2.5 लाखांपर्यंत. कुटुंबात आयकरदाता किंवा सरकारी कर्मचारी असल्यास अपात्र. e-KYC (पती/वडील सहित) आवश्यक. नवीन नोंदणी सुरू आहे का, पोर्टलवर तपासा."
+      },
+      "documents": ["aadhaar", "domicile", "incomeCert", "rationCard", "bank", "photo"],
+      "apply": {
+        "en": ["Open ladakibahin.maharashtra.gov.in, or visit an Anganwadi worker / Setu centre for help.", "Fill the form with Aadhaar-linked mobile, address and bank details.", "Complete e-KYC for yourself and your husband/father.", "Track status on the same portal using your login."],
+        "hi": ["ladakibahin.maharashtra.gov.in खोलें, या मदद के लिए आंगनवाड़ी सेविका / सेतु केंद्र जाएँ।", "आधार से जुड़ा मोबाइल, पता और बैंक विवरण भरें।", "अपना और पति/पिता का e-KYC पूरा करें।", "उसी पोर्टल पर लॉगिन करके स्थिति देखें।"],
+        "mr": ["ladakibahin.maharashtra.gov.in उघडा, किंवा मदतीसाठी अंगणवाडी सेविका / सेतू केंद्रात जा.", "आधार-संलग्न मोबाइल, पत्ता आणि बँक तपशील भरा.", "स्वतःचे आणि पती/वडिलांचे e-KYC पूर्ण करा.", "त्याच पोर्टलवर लॉगिन करून स्थिती तपासा."]
+      },
+      "applyUrl": "https://ladakibahin.maharashtra.gov.in",
+      "trackUrl": "https://ladakibahin.maharashtra.gov.in",
+      "sourceUrl": "https://ladakibahin.maharashtra.gov.in"
+    },
+    {
+      "id": "ujjwala",
+      "level": "central",
+      "intents": ["women"],
+      "name": {
+        "en": "Pradhan Mantri Ujjwala Yojana (free LPG connection)",
+        "hi": "प्रधानमंत्री उज्ज्वला योजना (मुफ़्त LPG कनेक्शन)",
+        "mr": "प्रधानमंत्री उज्ज्वला योजना (मोफत LPG जोडणी)"
+      },
+      "benefit": {
+        "en": "Deposit-free LPG connection with first refill and stove; subsidy on refills as notified by the government.",
+        "hi": "बिना जमा राशि LPG कनेक्शन, पहली रिफिल और चूल्हे के साथ; रिफिल पर सरकार द्वारा तय सब्सिडी।",
+        "mr": "अनामत रकमेशिवाय LPG जोडणी, पहिला सिलिंडर व शेगडीसह; रिफिलवर सरकारने ठरवलेले अनुदान."
+      },
+      "rules": {
+        "en": "Adult woman (18+) from a poor household with no existing LPG connection in the family. Poverty is checked through listed categories (SC/ST, PMAY-G, Antyodaya, etc.) or a 14-point declaration.",
+        "hi": "गरीब परिवार की वयस्क महिला (18+) जिसके परिवार में पहले से LPG कनेक्शन न हो। गरीबी सूचीबद्ध श्रेणियों (SC/ST, PMAY-G, अंत्योदय आदि) या 14-बिंदु घोषणा से जाँची जाती है।",
+        "mr": "गरीब कुटुंबातील प्रौढ महिला (18+) जिच्या कुटुंबात आधीपासून LPG जोडणी नाही. गरिबी सूचीबद्ध प्रवर्ग (SC/ST, PMAY-G, अंत्योदय इ.) किंवा 14-मुद्द्यांच्या घोषणापत्राने तपासली जाते."
+      },
+      "documents": ["aadhaar", "rationCard", "bank", "residence"],
+      "apply": {
+        "en": ["Visit your nearest LPG distributor or apply on pmuy.gov.in.", "Submit the KYC form with Aadhaar and ration card of the family.", "Note the request number given by the distributor."],
+        "hi": ["नज़दीकी LPG वितरक के पास जाएँ या pmuy.gov.in पर आवेदन करें।", "परिवार के आधार और राशन कार्ड के साथ KYC फॉर्म जमा करें।", "वितरक द्वारा दिया गया अनुरोध नंबर लिख लें।"],
+        "mr": ["जवळच्या LPG वितरकाकडे जा किंवा pmuy.gov.in वर अर्ज करा.", "कुटुंबाचे आधार आणि रेशन कार्डसह KYC फॉर्म द्या.", "वितरकाने दिलेला विनंती क्रमांक लिहून ठेवा."]
+      },
+      "applyUrl": "https://pmuy.gov.in",
+      "trackUrl": "https://pmuy.gov.in",
+      "sourceUrl": "https://pmuy.gov.in"
+    },
+    {
+      "id": "pmmvy",
+      "level": "central",
+      "intents": ["women"],
+      "name": {
+        "en": "Pradhan Mantri Matru Vandana Yojana (maternity benefit)",
+        "hi": "प्रधानमंत्री मातृ वंदना योजना",
+        "mr": "प्रधानमंत्री मातृ वंदना योजना"
+      },
+      "benefit": {
+        "en": "₹5,000 for the first child (in instalments); ₹6,000 for a second child if it is a girl.",
+        "hi": "पहले बच्चे के लिए ₹5,000 (किस्तों में); दूसरी संतान बेटी हो तो ₹6,000।",
+        "mr": "पहिल्या अपत्यासाठी ₹5,000 (हप्त्यांत); दुसरे अपत्य मुलगी असल्यास ₹6,000."
+      },
+      "rules": {
+        "en": "Pregnant or breastfeeding women, for the first child (and second child if a girl). Women in regular government jobs getting similar benefits are excluded.",
+        "hi": "गर्भवती या स्तनपान कराने वाली महिलाएँ, पहले बच्चे के लिए (और दूसरी संतान बेटी हो तो)। समान लाभ पाने वाली नियमित सरकारी नौकरी वाली महिलाएँ पात्र नहीं।",
+        "mr": "गर्भवती किंवा स्तनदा माता, पहिल्या अपत्यासाठी (आणि दुसरे अपत्य मुलगी असल्यास). समान लाभ मिळणाऱ्या नियमित सरकारी नोकरीतील महिला अपात्र."
+      },
+      "documents": ["aadhaar", "mcpCard", "bank", "mobile"],
+      "apply": {
+        "en": ["Register at your Anganwadi centre or health facility (ASHA worker can help), or on pmmvy.wcd.gov.in.", "Show the Mother and Child Protection (MCP) card and Aadhaar.", "Benefit is paid to your Aadhaar-linked bank account."],
+        "hi": ["आंगनवाड़ी केंद्र या स्वास्थ्य केंद्र पर पंजीकरण करें (आशा कार्यकर्ता मदद करेंगी), या pmmvy.wcd.gov.in पर।", "मातृ एवं शिशु सुरक्षा (MCP) कार्ड और आधार दिखाएँ।", "राशि आधार से जुड़े बैंक खाते में आती है।"],
+        "mr": ["अंगणवाडी केंद्र किंवा आरोग्य केंद्रात नोंदणी करा (आशा सेविका मदत करतील), किंवा pmmvy.wcd.gov.in वर.", "माता व बाल संरक्षण (MCP) कार्ड आणि आधार दाखवा.", "रक्कम आधार-संलग्न बँक खात्यात जमा होते."]
+      },
+      "applyUrl": "https://pmmvy.wcd.gov.in",
+      "trackUrl": "https://pmmvy.wcd.gov.in",
+      "sourceUrl": "https://pmmvy.wcd.gov.in"
+    }
+  ],
+  "documents": {
+    "aadhaar": { "en": "Aadhaar card", "hi": "आधार कार्ड", "mr": "आधार कार्ड" },
+    "ageProof": { "en": "Age proof (birth certificate, school leaving certificate or medical certificate)", "hi": "आयु प्रमाण (जन्म प्रमाणपत्र, स्कूल छोड़ने का प्रमाणपत्र या मेडिकल प्रमाणपत्र)", "mr": "वयाचा पुरावा (जन्म दाखला, शाळा सोडल्याचा दाखला किंवा वैद्यकीय प्रमाणपत्र)" },
+    "residence": { "en": "Residence proof (ration card, electricity bill or voter ID)", "hi": "निवास प्रमाण (राशन कार्ड, बिजली बिल या वोटर ID)", "mr": "रहिवासी पुरावा (रेशन कार्ड, वीज बिल किंवा मतदार ओळखपत्र)" },
+    "domicile": { "en": "Domicile / residence certificate of the state", "hi": "राज्य का अधिवास / निवास प्रमाणपत्र", "mr": "राज्याचा अधिवास / रहिवासी दाखला" },
+    "incomeCert": { "en": "Income certificate (from Tehsildar)", "hi": "आय प्रमाणपत्र (तहसीलदार से)", "mr": "उत्पन्नाचा दाखला (तहसीलदार)" },
+    "bplProof": { "en": "BPL / Antyodaya ration card or BPL list proof (if applicable)", "hi": "BPL / अंत्योदय राशन कार्ड या BPL सूची प्रमाण (यदि लागू हो)", "mr": "BPL / अंत्योदय रेशन कार्ड किंवा BPL यादी पुरावा (लागू असल्यास)" },
+    "bank": { "en": "Bank passbook (Aadhaar-linked account)", "hi": "बैंक पासबुक (आधार से जुड़ा खाता)", "mr": "बँक पासबुक (आधार-संलग्न खाते)" },
+    "photo": { "en": "Passport-size photograph", "hi": "पासपोर्ट साइज़ फोटो", "mr": "पासपोर्ट आकाराचा फोटो" },
+    "landRecord": { "en": "Land record (7/12 extract / khatauni)", "hi": "ज़मीन के कागज़ (खतौनी / 7/12)", "mr": "जमिनीचा उतारा (7/12)" },
+    "mobile": { "en": "Mobile number linked to Aadhaar", "hi": "आधार से जुड़ा मोबाइल नंबर", "mr": "आधारशी जोडलेला मोबाइल क्रमांक" },
+    "sowingCert": { "en": "Sowing certificate / crop details (for tenants: tenancy proof)", "hi": "बुवाई प्रमाणपत्र / फसल विवरण (बटाईदार: बटाई प्रमाण)", "mr": "पेरणी प्रमाणपत्र / पीक तपशील (कुळांसाठी: कूळ पुरावा)" },
+    "jobCard": { "en": "MGNREGA job card (if any)", "hi": "मनरेगा जॉब कार्ड (यदि हो)", "mr": "मनरेगा जॉब कार्ड (असल्यास)" },
+    "noHouseAffidavit": { "en": "Self-declaration of not owning a pucca house", "hi": "पक्का घर न होने की स्व-घोषणा", "mr": "पक्के घर नसल्याचे स्वयंघोषणापत्र" },
+    "rationCard": { "en": "Ration card (yellow / orange)", "hi": "राशन कार्ड", "mr": "रेशन कार्ड (पिवळे / केशरी)" },
+    "mcpCard": { "en": "Mother & Child Protection (MCP) card", "hi": "मातृ एवं शिशु सुरक्षा (MCP) कार्ड", "mr": "माता व बाल संरक्षण (MCP) कार्ड" }
+  }
+}

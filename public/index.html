@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="hi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#0F2C6B" />
+  <meta name="description" content="SarkarSathi AI — voice assistant to discover Indian government welfare schemes in Hindi, Marathi and English." />
+  <title>SarkarSathi AI — आपकी भाषा, आपका अधिकार</title>
+  <link rel="icon" href="/logo.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Mukta:wght@400;600;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <div class="app">
+    <header class="top">
+      <div class="brand">
+        <img src="/logo.svg" alt="" width="40" height="40" />
+        <div>
+          <h1>SarkarSathi AI</h1>
+          <p class="tagline" data-i18n="tagline">आपकी भाषा, आपका अधिकार</p>
+        </div>
+      </div>
+      <div class="top-actions">
+        <button class="icon-btn" id="historyBtn" data-i18n-title="history" title="पिछली बातचीत" aria-label="History">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 7v5l3 2M3.5 12a8.5 8.5 0 1 0 2.5-6M3 4v4h4"/></svg>
+        </button>
+        <button class="icon-btn" id="restartBtn" data-i18n-title="restart" title="नई बातचीत" aria-label="Restart">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12a8 8 0 1 1-2.3-5.7M20 4v4h-4"/></svg>
+        </button>
+      </div>
+    </header>
+
+    <nav class="lang" role="radiogroup" aria-label="Language / भाषा">
+      <button role="radio" data-lang="hi" aria-checked="true">हिंदी</button>
+      <button role="radio" data-lang="mr" aria-checked="false">मराठी</button>
+            <button role="radio" data-lang="kn" aria-checked="false">ಕನ್ನಡ</button>
+            <button role="radio" data-lang="ta" aria-checked="false">தமிழ்</button>
+    </nav>
+
+    <main id="chat" class="chat" aria-live="polite" aria-label="Conversation"></main>
+
+    <section class="dock">
+      <p id="caption" class="caption" aria-live="assertive"></p>
+      <div id="chips" class="chips"></div>
+
+      <div class="mic-row">
+        <button class="ctl" id="repeatBtn">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4zM16 8.5a5 5 0 0 1 0 7"/></svg>
+          <span data-i18n="repeat">फिर से सुनें</span>
+        </button>
+        <div class="mic-wrap">
+          <button id="micBtn" class="mic" aria-describedby="micLabel">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5.5 11a6.5 6.5 0 0 0 13 0M12 17.5V21M8.5 21h7"/></svg>
+          </button>
+          <span id="micLabel" class="mic-label" data-i18n="mic">बोलकर पूछिए</span>
+        </div>
+        <button class="ctl" id="slowBtn" aria-pressed="false">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="13" r="7.5"/><path d="M12 9v4l2 1.5M10 2.5h4"/></svg>
+          <span data-i18n="slow">धीरे बोलें</span>
+        </button>
+      </div>
+
+      <form id="textForm" class="text-row" autocomplete="off">
+        <input id="textInput" type="text" data-i18n-placeholder="type" placeholder="या यहाँ लिखिए…" aria-label="Type your question" />
+        <button type="submit" class="send" data-i18n="send">भेजें</button>
+      </form>
+
+      <div class="meta">
+        <label class="toggle"><input type="checkbox" id="autoListen" checked /> <span data-i18n="autoListen">अपने आप सुनें</span></label>
+        <span id="aiBadge" class="badge"></span>
+      </div>
+    </section>
+  </div>
+
+  <dialog id="historyDialog" class="sheet">
+    <h2 data-i18n="history">पिछली बातचीत</h2>
+    <ul id="historyList"></ul>
+    <form method="dialog"><button class="send" data-i18n="close">बंद करें</button></form>
+  </dialog>
+
+  <script src="/i18n.js"></script>
+  <script src="/kiosk-strings.js"></script>
+  <script src="/nlu.js"></script>
+  <script src="/voice.js"></script>
+  <script src="/app.js"></script>
+</body>
+</html>

@@ -1,6 +1,3 @@
-# Sarkar-Sathi-AI
-Scaler Wispr Flow Hackathon
-
 # SarkarSathi AI — आपकी भाषा, आपका अधिकार
 
 A voice-first assistant that helps Indian citizens find government welfare schemes, check likely eligibility, see which documents to keep ready and learn how to apply — by speaking Hindi, Marathi, English, Hinglish or Marathi-English.
