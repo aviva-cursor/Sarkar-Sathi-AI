@@ -1,0 +1,12 @@
+services:
+  sarkarsathi:
+    build: .
+    container_name: sarkarsathi-ai
+    ports:
+      - "3000:3000"
+    environment:
+      - PORT=3000
+      # Optional. Leave empty and the app still runs (AI answers show "key not set").
+      - ANTHROPIC_API_KEY=${ANTHROPIC_API_KEY:-}
+      - AI_MODEL=${AI_MODEL:-claude-sonnet-5-5}
+    restart: unless-stopped
