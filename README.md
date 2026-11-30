@@ -75,22 +75,6 @@ All optional (see `.env.example`):
 | `ANTHROPIC_API_KEY` | Enables free-form AI answers. Leave empty to run without |
 | `AI_MODEL` | Claude model id (default `claude-sonnet-5-5`) |
 
-## Demo script (≤ 3 minutes)
-
-Use Chrome. Tap the mic and speak each user line.
-
-**Journey 1 — senior citizen (Hindi, ~60s)**
-"मुझे सरकारी पेंशन कैसे मिलेगी?" → "अड़सठ साल" → "हाँ" → "नाशिक" → "गाँव में" → "अठारह हज़ार" → "हाँ" → "हाँ, पीला राशन कार्ड है" → results: IGNOAPS and Shravanbal likely → "कौनसे documents चाहिए?" → "अप्लाई कैसे करें?"
-(Shravanbal needs age 65+, so use 68 for this demo; try 62 afterwards to show "does not meet known criteria" with the reason.)
-
-**Journey 2 — farmer (Marathi, ~50s)**
-Switch to मराठी. "शेतकरी योजनेसाठी अर्ज कसा करू?" → "पंचेचाळीस" → "हो" → "लातूर" → "गावात" → "हो, जमीन माझ्या नावावर आहे" → "नाही" → "दीड लाख" → "हो" → PM-KISAN and crop insurance likely, application steps shown automatically.
-
-**Journey 3 — woman (Hinglish, ~50s)**
-Back to हिंदी. "Mahilaon ke liye kaun si yojana hai?" → "34" → "haan" → "Pune" → "shahar" → "1 lakh 20 hazaar" → "haan" → "nahi" → "nahi" → "nahi" → Ladki Bahin likely, Ujjwala needs verification → "kaagaz kaun se chahiye".
-
-**Show the voice safeguards (~20s)**: stay silent to trigger the reminder; say "mera aadhaar 1234 5678 9012" to show the privacy stop; tap the mic mid-reply to interrupt; tap "धीरे बोलें".
-
 ## Deploying a live link (optional)
 
 Any Docker host works. On Render: New → Web Service → connect this repo → runtime Docker → port 3000. Speech recognition needs HTTPS (or localhost), which Render provides.
